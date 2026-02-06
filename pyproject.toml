@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "m3irs"
+version = "0.1.0"
+description = "Multi-Modal Medical Insight & Reporting System (M3IRS) - modular ingestion, specialist encoders, and synthesis."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [{ name = "M3IRS Team" }]
+dependencies = [
+  "pydantic>=2.5",
+]
+
+[project.optional-dependencies]
+imaging = ["pydicom>=2.4", "numpy>=1.22", "Pillow>=10.0"]
+signals = ["numpy>=1.22", "pandas>=2.0"]
+ui = ["streamlit>=1.28"]
+dev = ["pytest>=7.0", "ruff>=0.5.0"]
+
+[project.scripts]
+m3irs = "m3irs.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+

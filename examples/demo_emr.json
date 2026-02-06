@@ -1,0 +1,15 @@
+{
+  "patient": {
+    "patient_id": "demo-001",
+    "age_years": 65,
+    "sex": "M"
+  },
+  "chief_complaint": "Fever and shortness of breath",
+  "labs": [
+    { "name": "WBC", "value": 13.2, "unit": "10^3/uL", "ref_low": 4.0, "ref_high": 11.0 },
+    { "name": "CRP", "value": 8.4, "unit": "mg/dL", "ref_low": 0.0, "ref_high": 0.5 },
+    { "name": "Creatinine", "value": 1.1, "unit": "mg/dL", "ref_low": 0.7, "ref_high": 1.3 }
+  ],
+  "notes": "Hx: HTN. Reports 2 days of productive cough. No chest pain reported."
+}
+
